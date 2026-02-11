@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /HdrHistogram.Benchmarking
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /HdrHistogram.Examples
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /HdrHistogram.UnitTests
+    schedule:
+      interval: daily
+
+  - package-ecosystem: nuget
+    directory: /HdrHistogram
+    schedule:
+      interval: daily
